@@ -1,21 +1,39 @@
-# Ruh · Android testing
+# Ruh · روح
 
-Ruh is a free Islamic companion for reading, learning to pray and building a daily practice. No account is needed.
+**A quiet place to explore Islam, learn to pray and spend time with the Quran.**
 
-**[Download Ruh for Android](https://github.com/sirusmonkey/RUH/releases/download/v0.1.0-beta.1/Ruh-0.1.0-beta.1.apk)** · [Release notes and checksum](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.0-beta.1)
+Assalamu alaikum, I’m Adam. I built Ruh because I wanted a quiet place to read the Quran and make time for prayer. If you’re curious about Islam or learning to pray for the first time, I’ve made a place for you here too.
 
-## Install the beta
+Ruh is free, with no ads, accounts or tracking. You can read the full Quran offline and keep your bookmarks on your phone.
 
-1. Open the download link on your Android phone and select the APK. GitHub’s source archives contain documentation only.
-2. Open the downloaded file. If prompted, allow installation from your browser or file manager for this install, then turn that permission off again.
-3. Open Ruh and choose a mode. Try changing modes in Settings, saving a bookmark and reopening it offline.
+**[Download Ruh 0.1.2 for Android](https://github.com/sirusmonkey/RUH/releases/download/v0.1.2/Ruh-0.1.2.apk)** · [Installation help](docs/wiki/Install.md) · [What changed](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.2)
 
-This test build uses a development signing key. If Android reports a signature conflict, stop before uninstalling. Uninstalling erases local data, including bookmarks and prayer history. A future production build may require a fresh install.
+<p align="center">
+  <img src="brand/store/1-welcome.png" width="31%" alt="Welcome to Ruh">
+  <img src="brand/store/4-revert.png" width="31%" alt="New to Islam practice guide">
+  <img src="brand/store/5-reader.png" width="31%" alt="Reading the Quran in Ruh">
+</p>
 
-## What to check
+## Where would you like to start?
 
-Try the prayer schedule with your city, the wudu guide, larger text and dark mode. Check prayer times against your local timetable. Devotional content and guidance are still awaiting qualified review.
+**Exploring Islam** lets you begin with a question. Read a short passage, tap unfamiliar words for an explanation and take your time. Prayer alerts stay off in this mode.
 
-## Send feedback
+**New to Islam** walks you through wudu with illustrations and helps you follow each of the five daily prayers. I’ve included a 30-step learning path and pocket guides you can come back to whenever you need them.
 
-Email [ruhinitiative@proton.me](mailto:ruhinitiative@proton.me) or use Settings → Support. Include your phone model, Android version, what you tried and what happened. Remove personal details from screenshots.
+**Daily Practice & Focus** brings prayer times, qibla, duas and dhikr together. You can choose which prayer reminders you want and plan focus sessions around salah.
+
+You can switch modes in Settings and keep your bookmarks. If you like to listen as you read, you can also download recitation by Mishary Rashid Alafasy.
+
+[Explore the guides](docs/wiki/Home.md) · [Privacy](docs/wiki/Privacy.md) · [Sources and review](docs/wiki/Sources-and-review.md)
+
+## Help me test Ruh
+
+This beta runs on Android 7.0 and newer. If you already have Ruh, install the APK over your current version. **Please don’t uninstall it to fix an update problem.** That would erase your local data.
+
+I’d love to hear where you got stuck, what felt useful and what you’d change. I’m especially grateful for corrections to references or practice instructions. The devotional content still needs qualified review. Please check prayer times against your local mosque.
+
+Email me at [ruhinitiative@proton.me](mailto:ruhinitiative@proton.me) or [open an issue](https://github.com/sirusmonkey/RUH/issues/new/choose). If something broke, please include your phone model, Android version and the steps you took. Leave personal details out of public reports.
+
+Jazakum Allahu khayran for helping me improve Ruh.
+
+Adam

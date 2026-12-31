@@ -1,0 +1,1 @@
+I’ve included three screenshots here so you can preview [the welcome screen](1-welcome.png), [New to Islam](4-revert.png) and [the Quran reader](5-reader.png) before you [download Ruh](../../README.md).
