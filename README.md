@@ -6,7 +6,7 @@ Assalamu alaikum, I’m Adam. I built Ruh because I wanted a quiet place to read
 
 Ruh is free, with no ads, accounts or tracking. You can read the full Quran offline and keep your bookmarks on your phone.
 
-**[Download Ruh 0.1.7 for Android](https://github.com/sirusmonkey/RUH/releases/download/v0.1.7/Ruh-0.1.7.apk)** · [Installation help](docs/wiki/Install.md) · [What changed](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.7)
+**[Download Ruh 0.1.7 for Android](https://github.com/sirusmonkey/RUH/releases/download/v0.1.7/Ruh-0.1.7.apk)** · [Installation help](https://github.com/sirusmonkey/RUH/wiki/Install) · [What changed](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.7)
 
 [Smaller download for 64-bit ARM phones](https://github.com/sirusmonkey/RUH/releases/download/v0.1.7/Ruh-0.1.7-arm64.apk) · 79.7 MiB
 
@@ -20,7 +20,7 @@ Choose from Arabic, Urdu, Hindi, Bengali, Tamil, Malayalam, Kannada, Telugu, Ind
 
 These packs are drafts. I used translation tools, then checked what I could. Each pack covers the 200 Exploring Islam questions, short answers and explanations. Some buttons, duas, glossary notes and other reading can still appear in English, especially in Hindi, Tamil, Malayalam, Kannada and Telugu. If a line reads awkwardly or changes the meaning, please send me the question and the language.
 
-[How the languages work](docs/wiki/Languages.md)
+[How the languages work](https://github.com/sirusmonkey/RUH/wiki/Languages)
 
 ## What I’ve added
 
@@ -50,7 +50,7 @@ You can now listen through morning and evening adhkar, return to your place in t
 
 You can switch modes in Settings and keep your bookmarks. If you like to listen as you read, you can also download recitation by Mishary Rashid Alafasy.
 
-[Explore the guides](docs/wiki/Home.md) · [Languages](docs/wiki/Languages.md) · [Privacy](docs/wiki/Privacy.md) · [Sources and review](docs/wiki/Sources-and-review.md)
+[Explore the guides](https://github.com/sirusmonkey/RUH/wiki) · [Languages](https://github.com/sirusmonkey/RUH/wiki/Languages) · [Privacy](https://github.com/sirusmonkey/RUH/wiki/Privacy) · [Sources and review](https://github.com/sirusmonkey/RUH/wiki/Sources-and-review)
 
 ## Help me test Ruh
 
