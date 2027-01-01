@@ -10,7 +10,7 @@ Journal entries live in app storage without a separate password or separate encr
 
 ## When you go online
 
-Optional Quran recitation and translation downloads contact Islamic Network or jsDelivr. Looking up additional word meanings sends the requested verse reference to Quran.com and saves the result locally. The optional mosque search contacts Masjidbox with your search details. Checking for updates contacts GitHub. Those providers receive normal network details such as your IP address.
+Optional recitation downloads contact Islamic Network. Quran translations come from Quran.com. Choosing an app language downloads that language file from GitHub. Looking up additional word meanings sends the requested verse reference to Quran.com and saves the result locally. The optional mosque search contacts Masjidbox with your search details. Checking for updates contacts GitHub. Those providers receive normal network details such as your IP address.
 
 Device speech uses an installed offline Arabic voice on Android. The home widget and reminders can show prayer information outside the app. You can disable them in your phone or app settings.
 

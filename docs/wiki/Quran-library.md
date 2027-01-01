@@ -6,7 +6,7 @@ The reader can show transliteration, change type size, and bookmark. Study sheet
 
 ## Extra editions
 
-You can install another translation from the fawazahmed0 catalog. Ruh only keeps an edition after all 6,236 verse references match. If a file is short or scrambled, the install should fail rather than show a partial Quran.
+You can install another translation from Quran.com. Where a verse is blank, as in parts of the Kannada edition, Ruh shows a labelled English Pickthall fallback. Ruh only keeps an edition after all 6,236 verse references match. If a file is short or scrambled, the install should fail rather than show a partial Quran.
 
 QUL JSON import is there if you already have a complete verse-keyed file.
 

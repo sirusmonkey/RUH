@@ -4,13 +4,13 @@ I’ve included references so you can check what you read in Ruh. I still need a
 
 ## Quran
 
-Arabic text is from Tanzil, via Al Quran Cloud, and is bundled. Tanzil's terms say the text must stay verbatim, the source must be named, and there must be a link to [tanzil.net](https://tanzil.net). The notice is in `assets/content/TANZIL-LICENSE.txt`.
+I use [Quran.com](https://quran.com/) for the Arabic text, Pickthall’s English translation and additional translation downloads. Alafasy recitation credits are on [Al Quran Cloud](https://alquran.cloud/credits).
 
-Pickthall's translation and Alafasy recitation credits are on [Al Quran Cloud](https://alquran.cloud/credits). Extra editions come from the [fawazahmed0 Quran API](https://github.com/fawazahmed0/quran-api).
+I used translation tools for the app interface and explanatory answers. You can compare answers with the English original and send corrections to ruhinitiative@proton.me.
 
 ## Study notes
 
-The study library uses Quranpedia, Tafsir al-Jalalayn, and Saheeh International via QuranEnc. Quranpedia's license is in `assets/content/QURANPEDIA-LICENSE.md`. Their note is blunt: the content is continuously corrected, and distributing outdated Quranic text is the distributor's responsibility. I need to keep that copy current.
+The study library uses Quranpedia, Tafsir al-Jalalayn, and Saheeh International via Quran.com. Quranpedia's license is in `assets/content/QURANPEDIA-LICENSE.md`. Their note is blunt: the content is continuously corrected, and distributing outdated Quranic text is the distributor's responsibility. I need to keep that copy current.
 
 ## Practice and hadith
 

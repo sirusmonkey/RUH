@@ -9,4 +9,4 @@
 - [Sources and review](Sources-and-review.md)
 - [Known limitations](Known-limitations.md)
 
-[Android 0.1.3](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.3) · [Issues](https://github.com/sirusmonkey/RUH/issues)
+[Android 0.1.7](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.7) · [Issues](https://github.com/sirusmonkey/RUH/issues)

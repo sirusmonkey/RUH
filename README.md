@@ -6,9 +6,15 @@ Assalamu alaikum, I’m Adam. I built Ruh because I wanted a quiet place to read
 
 Ruh is free, with no ads, accounts or tracking. You can read the full Quran offline and keep your bookmarks on your phone.
 
-**[Download Ruh 0.1.3 for Android](https://github.com/sirusmonkey/RUH/releases/download/v0.1.3/Ruh-0.1.3.apk)** · [Installation help](docs/wiki/Install.md) · [What changed](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.3)
+**[Download Ruh 0.1.7 for Android](https://github.com/sirusmonkey/RUH/releases/download/v0.1.7/Ruh-0.1.7.apk)** · [Installation help](docs/wiki/Install.md) · [What changed](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.7)
 
-[Smaller download for 64-bit ARM phones](https://github.com/sirusmonkey/RUH/releases/download/v0.1.3/Ruh-0.1.3-arm64.apk) · 99.4 MiB
+[Smaller download for 64-bit ARM phones](https://github.com/sirusmonkey/RUH/releases/download/v0.1.7/Ruh-0.1.7-arm64.apk) · 79.7 MiB
+
+## Choose your language
+
+I’ve added 14 optional languages alongside English. Open **Settings → App language** and tap the one you want. Ruh downloads it once and keeps it on your phone. You can read all 200 Exploring Islam questions and answers offline and switch back to English to compare them.
+
+Choose from Arabic, Urdu, Hindi, Bengali, Tamil, Malayalam, Kannada, Telugu, Indonesian, Malay, Turkish, French, Spanish and German. You can choose a Quran.com translation separately in the reader.
 
 ## What I’ve added
 
