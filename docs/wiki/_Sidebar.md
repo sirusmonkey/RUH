@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [Install](Install.md)
+- [Languages](Languages.md)
 - [The three modes](The-three-modes.md)
 - [Prayer times and alerts](Prayer-times-and-alerts.md)
 - [Quran library](Quran-library.md)

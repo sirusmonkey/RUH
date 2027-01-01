@@ -4,7 +4,7 @@ Download [Ruh-0.1.7.apk](https://github.com/sirusmonkey/RUH/releases/download/v0
 
 For a smaller download on 64-bit ARM phones, use [Ruh-0.1.7-arm64.apk](https://github.com/sirusmonkey/RUH/releases/download/v0.1.7/Ruh-0.1.7-arm64.apk). Choose the standard APK above if you are unsure.
 
-Open **Settings → App language** to download your language. You only need the APK to get started.
+Open **Settings → App language** to download your language. You only need the APK to get started. The packs are drafts, and some lines can still appear in English. [Languages](Languages.md) has the longer note.
 
 ## SHA-256 checksums
 

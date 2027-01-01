@@ -10,11 +10,17 @@ Ruh is free, with no ads, accounts or tracking. You can read the full Quran offl
 
 [Smaller download for 64-bit ARM phones](https://github.com/sirusmonkey/RUH/releases/download/v0.1.7/Ruh-0.1.7-arm64.apk) · 79.7 MiB
 
+You can also [read in the browser](https://ruh-initiative.autumnalbeech2048.chatgpt.site). The Android app is still the full beta.
+
 ## Choose your language
 
-I’ve added 14 optional languages alongside English. Open **Settings → App language** and tap the one you want. Ruh downloads it once and keeps it on your phone. You can read all 200 Exploring Islam questions and answers offline and switch back to English to compare them.
+I’ve added 14 optional languages alongside English. Open **Settings → App language** and tap the one you want. Ruh downloads it once and keeps it on your phone. After that you can read offline and switch back to English whenever you want to compare a line.
 
-Choose from Arabic, Urdu, Hindi, Bengali, Tamil, Malayalam, Kannada, Telugu, Indonesian, Malay, Turkish, French, Spanish and German. You can choose a Quran.com translation separately in the reader.
+Choose from Arabic, Urdu, Hindi, Bengali, Tamil, Malayalam, Kannada, Telugu, Indonesian, Malay, Turkish, French, Spanish and German. Arabic and Urdu read right to left. You can choose a Quran.com translation separately in the reader. Changing the app language does not change a prayer-calculation method you already saved.
+
+These packs are drafts. I used translation tools, then checked what I could. Each pack covers the 200 Exploring Islam questions, short answers and explanations. Some buttons, duas, glossary notes and other reading can still appear in English, especially in Hindi, Tamil, Malayalam, Kannada and Telugu. If a line reads awkwardly or changes the meaning, please send me the question and the language.
+
+[How the languages work](docs/wiki/Languages.md)
 
 ## What I’ve added
 
@@ -44,15 +50,15 @@ You can now listen through morning and evening adhkar, return to your place in t
 
 You can switch modes in Settings and keep your bookmarks. If you like to listen as you read, you can also download recitation by Mishary Rashid Alafasy.
 
-[Explore the guides](docs/wiki/Home.md) · [Privacy](docs/wiki/Privacy.md) · [Sources and review](docs/wiki/Sources-and-review.md)
+[Explore the guides](docs/wiki/Home.md) · [Languages](docs/wiki/Languages.md) · [Privacy](docs/wiki/Privacy.md) · [Sources and review](docs/wiki/Sources-and-review.md)
 
 ## Help me test Ruh
 
 This beta runs on Android 7.0 and newer. If you already have Ruh, install the APK over your current version. **Please don’t uninstall it to fix an update problem.** That would erase your local data.
 
-I’d love to hear where you got stuck, what felt useful and what you’d change. I’m especially grateful for corrections to references or practice instructions. The devotional content still needs qualified review. Please check prayer times against your local mosque.
+I’d love to hear where you got stuck, what felt useful and what you’d change. I’m especially grateful for corrections to references, practice instructions, or a translation that changes the meaning. The devotional content still needs qualified review. Please check prayer times against your local mosque.
 
-Email me at [ruhinitiative@proton.me](mailto:ruhinitiative@proton.me) or [open an issue](https://github.com/sirusmonkey/RUH/issues/new/choose). If something broke, please include your phone model, Android version and the steps you took. Leave personal details out of public reports.
+Email me at [ruhinitiative@proton.me](mailto:ruhinitiative@proton.me) or [open an issue](https://github.com/sirusmonkey/RUH/issues/new/choose). If something broke, please include your phone model, Android version and the steps you took. If a translation is wrong, include the language. Leave personal details out of public reports.
 
 Jazakum Allahu khayran for helping me improve Ruh.
 

@@ -20,7 +20,7 @@ Exploring Islam suspends these alerts.
 
 The Android widget shows the next prayer from a cached queue. It asks for a refresh about every 30 minutes. If the queue is stale, open the app.
 
-iOS WidgetKit source is in `ios/RuhPrayerWidget`. It still needs an Xcode widget target, the App Group `group.com.ruh.app`, and a test on a real phone. I have not finished that.
+iPhone is not in this beta. I have not finished the iPhone prayer widget.
 
 ## What I do not claim
 
