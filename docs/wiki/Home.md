@@ -2,7 +2,7 @@
 
 I built Ruh to help you explore Islam, learn to pray and read the Quran at your own pace. Here are my notes on getting started.
 
-The public Android build is [Ruh 0.1.2](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.2). The APK is signed with a development key. If a later install complains about the signature, stop before uninstalling. Uninstalling deletes local bookmarks and prayer history.
+The public Android build is [Ruh 0.1.3](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.3). The APK is signed with a development key. If a later install complains about the signature, stop before uninstalling. Uninstalling deletes local bookmarks and prayer history.
 
 You can also [see the screenshots and download the latest beta](https://github.com/sirusmonkey/RUH#readme).
 

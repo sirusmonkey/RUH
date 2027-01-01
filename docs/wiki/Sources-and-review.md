@@ -22,6 +22,10 @@ Pocket guides and practice instructions still need a qualified reviewer. I have 
 
 The Android adhan is Aishatu98's CC0 recording. The Alhamdulillah clip is ArabicAudios, CC BY-SA 3.0, converted to AAC. Piper pronunciation clips and the device Arabic voice still need checking with a teacher.
 
+I’ve included 175 Alafasy readings and excerpts, 71 recordings from the [Hisn al-Muslim collection](https://github.com/YousefAsalya/Islamic-Pro-azkar-API) and ten labeled synthetic pronunciation aids. Some tracks are trimmed to follow the printed words. The collection’s MIT notice is bundled in the app. I’m still looking for qualified reviewers and original recordings for the remaining entries.
+
+The daily prompts and mood suggestions are my own study aids. I use [Quran.com](https://quran.com/) for additional word meanings. Please read whole verses for context.
+
 ## Fonts and art
 
 Inter, Lora, and Amiri ship with their licenses. Launcher artwork is `assets/ruh.jpeg`.

@@ -1,11 +1,14 @@
 # Install the Android beta
 
-Download [Ruh-0.1.2.apk](https://github.com/sirusmonkey/RUH/releases/download/v0.1.2/Ruh-0.1.2.apk) on Android 7.0 or newer. Open the file and allow the install if the phone asks.
+Download [Ruh-0.1.3.apk](https://github.com/sirusmonkey/RUH/releases/download/v0.1.3/Ruh-0.1.3.apk) on Android 7.0 or newer. Open the file and allow the install if the phone asks.
 
-SHA-256:
+For a smaller download on 64-bit ARM phones, use [Ruh-0.1.3-arm64.apk](https://github.com/sirusmonkey/RUH/releases/download/v0.1.3/Ruh-0.1.3-arm64.apk). Choose the standard APK above if you are unsure.
+
+## SHA-256 checksums
 
 ```
-fdb650a85a79f2bc21652e798baada3993b72950dbfeb7eb79b649044b3e6eab
+15d03a0e5b8d16556ec719f28a3ed5bb094a2c020d32530086bef4a9d919ef40  Ruh-0.1.3-arm64.apk
+f3cb182ae0b75c006ef7fa1dcc86658418bf1b1ea0165a65f4b6de6533a4040e  Ruh-0.1.3.apk
 ```
 
 The source archives on that release are documentation only. They are not a second APK.

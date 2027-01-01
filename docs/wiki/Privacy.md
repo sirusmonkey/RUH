@@ -1,17 +1,21 @@
-# Privacy
+# Privacy in Ruh
 
-Settings, city, bookmarks, prayer check-ins, saved duas, and dhikr counts stay on the device. Ruh does not ask for GPS. There is no account, advertising, or tracking.
+I built Ruh without accounts, ads or analytics. I don’t receive your journal, feelings, bookmarks, location settings or prayer history when you use the app.
 
-Android backup is off for the app (`allowBackup="false"`), so a phone backup should not quietly copy this local data.
+## What stays on your phone
 
-## When the phone does use the network
+Ruh remembers your city, reminders, learning progress, reading position, bookmarks, prayer check-ins and dhikr counts locally. Mood suggestions run on the device and the app does not save a mood history. The prayer compass uses the city you choose and the phone’s sensors. Ruh does not request GPS location.
 
-Optional chapter audio, extra translations, and mosque search contact Islamic Network, jsDelivr, or Masjidbox. In version 0.1.2, Android users can select Settings → Support → Check for updates to read `version.json` from GitHub. The published 0.1.1 build checks automatically on startup after onboarding. Those services see a normal web request, including an IP address.
+Journal entries live in app storage without a separate password or separate encryption. Anyone who can open the app can read them. Use Delete entry to remove a note. Android app backup is disabled. Clearing app data or uninstalling removes your local data and downloads. I cannot restore them.
 
-Opening a map, RSVP, license, or support link leaves the app.
+## When you go online
 
-The bundled community directory is sample data. A real directory needs `--dart-define=RUH_HUB_URL=` pointing at your own HTTPS `hub.json`. Masjidbox search needs a developer key typed in for each lookup. Do not put that key in the repo.
+Optional Quran recitation and translation downloads contact Islamic Network or jsDelivr. Looking up additional word meanings sends the requested verse reference to Quran.com and saves the result locally. The optional mosque search contacts Masjidbox with your search details. Checking for updates contacts GitHub. Those providers receive normal network details such as your IP address.
 
-## Uninstalling
+Device speech uses an installed offline Arabic voice on Android. The home widget and reminders can show prayer information outside the app. You can disable them in your phone or app settings.
 
-Uninstalling deletes local bookmarks and prayer history. The beta signing warning matters here: if Android forces a fresh install later, that local data goes with it.
+## Feedback
+
+Send feedback opens your email app. You choose what to send. If you email me I receive your address and message and use them to respond to your report. GitHub issues are public. Please leave private notes, location details and personal information out of screenshots and reports.
+
+For questions or requests about an email you sent me, contact [ruhinitiative@proton.me](mailto:ruhinitiative@proton.me).

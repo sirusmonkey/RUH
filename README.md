@@ -6,7 +6,21 @@ Assalamu alaikum, I’m Adam. I built Ruh because I wanted a quiet place to read
 
 Ruh is free, with no ads, accounts or tracking. You can read the full Quran offline and keep your bookmarks on your phone.
 
-**[Download Ruh 0.1.2 for Android](https://github.com/sirusmonkey/RUH/releases/download/v0.1.2/Ruh-0.1.2.apk)** · [Installation help](docs/wiki/Install.md) · [What changed](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.2)
+**[Download Ruh 0.1.3 for Android](https://github.com/sirusmonkey/RUH/releases/download/v0.1.3/Ruh-0.1.3.apk)** · [Installation help](docs/wiki/Install.md) · [What changed](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.3)
+
+[Smaller download for 64-bit ARM phones](https://github.com/sirusmonkey/RUH/releases/download/v0.1.3/Ruh-0.1.3-arm64.apk) · 99.4 MiB
+
+## What I’ve added
+
+Some days I want to look up a verse. Other days I just need somewhere to start. I added **How are you feeling?** so you can choose a feeling and find a related dua, a Quran passage and a question to reflect on. Your journal stays on your phone.
+
+<p align="center">
+  <img src="brand/store/personal.png" width="31%" alt="Mood suggestions and a daily reflection">
+  <img src="brand/store/journey.png" width="31%" alt="Day one of My First 30 Days">
+  <img src="brand/store/questions.png" width="31%" alt="Exploring Islam with search and glossary">
+</p>
+
+You can now listen through morning and evening adhkar, return to your place in the Quran and repeat a verse after downloading the chapter recitation. I’ve included word meanings for Al-Fatihah and Al-Ikhlas offline. Other word lookups use Quran.com and stay on your device after the first lookup.
 
 <p align="center">
   <img src="brand/store/1-welcome.png" width="31%" alt="Welcome to Ruh">
@@ -18,7 +32,7 @@ Ruh is free, with no ads, accounts or tracking. You can read the full Quran offl
 
 **Exploring Islam** lets you begin with a question. Read a short passage, tap unfamiliar words for an explanation and take your time. Prayer alerts stay off in this mode.
 
-**New to Islam** walks you through wudu with illustrations and helps you follow each of the five daily prayers. I’ve included a 30-step learning path and pocket guides you can come back to whenever you need them.
+**New to Islam** walks you through wudu with illustrations and helps you follow each of the five daily prayers. I’ve included 30 different daily activities and pocket guides you can come back to whenever you need them.
 
 **Daily Practice & Focus** brings prayer times, qibla, duas and dhikr together. You can choose which prayer reminders you want and plan focus sessions around salah.
 
