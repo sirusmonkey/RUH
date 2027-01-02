@@ -1,16 +1,16 @@
 # Install the Android beta
 
-Download [Ruh-0.1.7.apk](https://github.com/sirusmonkey/RUH/releases/download/v0.1.7/Ruh-0.1.7.apk) on Android 7.0 or newer. Open the file and allow the install if the phone asks.
+Download [Ruh-0.1.8.apk](https://github.com/sirusmonkey/RUH/releases/download/v0.1.8/Ruh-0.1.8.apk) on Android 7.0 or newer. Open the file and allow the install if the phone asks.
 
-For a smaller download on 64-bit ARM phones, use [Ruh-0.1.7-arm64.apk](https://github.com/sirusmonkey/RUH/releases/download/v0.1.7/Ruh-0.1.7-arm64.apk). Choose the standard APK above if you are unsure.
+For a smaller download on 64-bit ARM phones, use [Ruh-0.1.8-arm64.apk](https://github.com/sirusmonkey/RUH/releases/download/v0.1.8/Ruh-0.1.8-arm64.apk). Choose the standard APK above if you are unsure.
 
 Open **Settings → App language** to download your language. You only need the APK to get started. The packs are drafts, and some lines can still appear in English. [Languages](Languages.md) has the longer note.
 
 ## SHA-256 checksums
 
 ```
-8bed12f7d4947366f698f389cbde6a24d7c3c288011b2323cd3733b135f0b453  Ruh-0.1.7-arm64.apk
-d810edc1bab97be689540363453483aeffd8da92d96752c1fad6bbe3937c1850  Ruh-0.1.7.apk
+a5ee4cf2f7cc6572f797a9e609f9f1dfa5fefcbf7df2276bc495ac66d53413ca  Ruh-0.1.8-arm64.apk
+20294b07edd8a2017000ca7db09ee372eee10cbd94ed67c42df643eaa4c89011  Ruh-0.1.8.apk
 ```
 
 The source archives on that release are documentation only. They are not a second APK.

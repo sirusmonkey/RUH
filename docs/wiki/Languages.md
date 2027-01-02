@@ -10,7 +10,9 @@ Arabic and Urdu read right to left. Hindi and Urdu are separate. Indonesian and 
 
 Each pack includes the 200 Exploring Islam questions, the short answers, and the explanations. I used translation tools and checked the results. They are still drafts. A native reader has not signed them off.
 
-Some screens can still show English. That happens when a label or a reading note is missing from the pack. Hindi, Tamil, Malayalam, Kannada and Telugu still fall back to English for a lot of the duas, glossary notes, reflections and name meanings. I’d rather leave the English there than guess at a religious line.
+I added all 30 journey headings and both glossary explanations for each term in Hindi, Tamil, Malayalam, Kannada and Telugu. Some reading, devotional meanings and interface labels still appear in English.
+
+A verified pack from 0.1.7 works offline after the update. Open **Settings → App language** and tap the update icon beside the saved language to download the new version.
 
 Quoted hadith stays in the published English wording I already had. I have not generated Quran or hadith text.
 
@@ -24,4 +26,4 @@ Changing the app language does not change a prayer-calculation method you alread
 
 Please send me the language, the screen, and the line as it appears. Email [ruhinitiative@proton.me](mailto:ruhinitiative@proton.me) or open an issue. A correction to meaning matters more to me than a smoother sentence.
 
-The JSON files on the [0.1.7 release](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.7) are the language packs the app downloads. They are not a second APK.
+The JSON files on the [0.1.8 release](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.8) are the language packs the app downloads. They are not a second APK.

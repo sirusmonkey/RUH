@@ -6,11 +6,17 @@ Assalamu alaikum, I’m Adam. I built Ruh because I wanted a quiet place to read
 
 Ruh is free, with no ads, accounts or tracking. You can read the full Quran offline and keep your bookmarks on your phone.
 
-**[Download Ruh 0.1.7 for Android](https://github.com/sirusmonkey/RUH/releases/download/v0.1.7/Ruh-0.1.7.apk)** · [Installation help](https://github.com/sirusmonkey/RUH/wiki/Install) · [What changed](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.7)
+**[Download Ruh 0.1.8 for Android](https://github.com/sirusmonkey/RUH/releases/download/v0.1.8/Ruh-0.1.8.apk)** · [Installation help](https://github.com/sirusmonkey/RUH/wiki/Install) · [What changed](https://github.com/sirusmonkey/RUH/releases/tag/v0.1.8)
 
-[Smaller download for 64-bit ARM phones](https://github.com/sirusmonkey/RUH/releases/download/v0.1.7/Ruh-0.1.7-arm64.apk) · 79.7 MiB
+[Smaller download for 64-bit ARM phones](https://github.com/sirusmonkey/RUH/releases/download/v0.1.8/Ruh-0.1.8-arm64.apk) · 79.7 MiB
 
 You can also [read in the browser](https://ruh-initiative.autumnalbeech2048.chatgpt.site). The Android app is still the full beta.
+
+## What I changed in 0.1.8
+
+I made it easier to find your language and keep reading offline. If you saved a language in 0.1.7, it still works after you upgrade. Tap the update icon beside it in **Settings → App language** when you’re ready for the new wording.
+
+I also added the glossary definitions and all 30 daily journey headings in Hindi, Tamil, Malayalam, Kannada and Telugu.
 
 ## Choose your language
 
@@ -18,7 +24,7 @@ I’ve added 14 optional languages alongside English. Open **Settings → App la
 
 Choose from Arabic, Urdu, Hindi, Bengali, Tamil, Malayalam, Kannada, Telugu, Indonesian, Malay, Turkish, French, Spanish and German. Arabic and Urdu read right to left. You can choose a Quran.com translation separately in the reader. Changing the app language does not change a prayer-calculation method you already saved.
 
-These packs are drafts. I used translation tools, then checked what I could. Each pack covers the 200 Exploring Islam questions, short answers and explanations. Some buttons, duas, glossary notes and other reading can still appear in English, especially in Hindi, Tamil, Malayalam, Kannada and Telugu. If a line reads awkwardly or changes the meaning, please send me the question and the language.
+These packs are drafts. I used translation tools, then checked what I could. Each pack covers the 200 Exploring Islam questions, short answers and explanations. Some buttons, duas and other reading can still appear in English, especially in Hindi, Tamil, Malayalam, Kannada and Telugu. If a line reads awkwardly or changes the meaning, please send me the question and the language.
 
 [How the languages work](https://github.com/sirusmonkey/RUH/wiki/Languages)
 
